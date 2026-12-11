@@ -34,6 +34,9 @@
   .day .ev { font-size:11px; line-height:1.25; display:block; margin-top:2px; }
   @media (prefers-color-scheme: dark) { .day{background:#211d19;border-color:#3a332c} .day.event{background:#2b2118;border-color:#9a3412} }
   @media (max-width:520px) { .day{min-height:52px;padding:4px} .day .ev{font-size:10px} }
+  a.day { text-decoration:none; color:inherit; cursor:pointer; display:block; }
+  a.day:hover, a.day:focus { border-color:#b45309; box-shadow:0 0 0 2px rgba(180,83,9,.25); }
+  .card:target { outline:2px solid #b45309; }
   footer { margin-top:36px; font-size:14px; }
 </style>
 </head>
@@ -58,19 +61,19 @@
       <div class="day"><span class="num">8</span></div>
       <div class="day"><span class="num">9</span></div>
       <div class="day"><span class="num">10</span></div>
-      <div class="day event today"><span class="num">11</span><span class="ev">Lunch 1pm</span></div>
-      <div class="day event"><span class="num">12</span><span class="ev">Flight 7am*</span></div>
+      <a class="day event today" href="#dec11" aria-label="See details for December 11"><span class="num">11</span><span class="ev">Lunch 1pm</span></a>
+      <a class="day event" href="#dec12" aria-label="See details for December 12"><span class="num">12</span><span class="ev">Flight 7am*</span></a>
       <div class="day"><span class="num">13</span></div>
       <div class="day"><span class="num">14</span></div>
-      <div class="day event"><span class="num">15</span><span class="ev">Dinner 7pm</span></div>
+      <a class="day event" href="#dec15" aria-label="See details for December 15"><span class="num">15</span><span class="ev">Dinner 7pm</span></a>
       <div class="day"><span class="num">16</span></div>
       <div class="day"><span class="num">17</span></div>
       <div class="day"><span class="num">18</span></div>
       <div class="day"><span class="num">19</span></div>
       <div class="day"><span class="num">20</span></div>
-      <div class="day event"><span class="num">21</span><span class="ev">Family meeting 12pm</span></div>
+      <a class="day event" href="#dec21" aria-label="See details for December 21"><span class="num">21</span><span class="ev">Family meeting 12pm</span></a>
       <div class="day"><span class="num">22</span></div>
-      <div class="day event"><span class="num">23</span><span class="ev">Fly to SF</span></div>
+      <a class="day event" href="#dec23" aria-label="See details for December 23"><span class="num">23</span><span class="ev">Fly to SF</span></a>
       <div class="day"><span class="num">24</span></div>
       <div class="day"><span class="num">25</span></div>
       <div class="day"><span class="num">26</span></div>
@@ -82,32 +85,32 @@
       <div class="day empty"></div>
       <div class="day empty"></div>
     </div>
-    <p class="muted" style="font-size:13px">* Dec 12 flight to confirm. Details below.</p>
+    <p class="muted" style="font-size:13px">Tap a highlighted day to see its details. * Dec 12 flight to confirm.</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="dec11">
     <div class="date">Friday, Dec 11 · 1:00 PM</div>
     <p class="title">Lunch at Ros'niyom</p>
     <p class="detail muted">Siam Paragon, G floor · 4 people · walk-in</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="dec12">
     <div class="date">Saturday, Dec 12 · 7:00 AM</div>
     <p class="title">Flight to Phitsanulok <span class="badge">To confirm</span></p>
     <p class="detail muted">Thai AirAsia FD3308 · Don Mueang (DMK) → Phitsanulok (PHS), arriving about 8:00 AM</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="dec15">
     <div class="date">Tuesday, Dec 15 · 7:00 PM</div>
     <p class="title">Dinner with a friend</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="dec21">
     <div class="date">Monday, Dec 21 · 12:00 PM</div>
     <p class="title">Family meeting</p>
   </section>
 
-  <section class="card">
+  <section class="card" id="dec23">
     <div class="date">Wednesday, Dec 23</div>
     <p class="title">Fly back to San Francisco</p>
     <p class="detail muted">Singapore Airlines, Bangkok → Singapore → San Francisco · lands 6:35 PM San Francisco time</p>
