@@ -21,6 +21,19 @@
   .detail { margin:4px 0 0; }
   .badge { display:inline-block; font-size:12px; font-weight:700; padding:2px 8px; border-radius:999px;
            background:#fef3c7; color:#92400e; vertical-align:2px; margin-left:6px; }
+
+  .month { margin-bottom:28px; }
+  .month h2 { font-size:22px; margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; }
+  .dow { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; text-align:center; padding:4px 0; }
+  .day { min-height:64px; border:1px solid #e7ded2; border-radius:10px; padding:6px; background:#fff; }
+  .day.empty { border:none; background:transparent; }
+  .day .num { font-weight:650; font-size:14px; display:block; }
+  .day.event { background:#fff7ed; border-color:#fdba74; }
+  .day.today { outline:2px solid #b45309; }
+  .day .ev { font-size:11px; line-height:1.25; display:block; margin-top:2px; }
+  @media (prefers-color-scheme: dark) { .day{background:#211d19;border-color:#3a332c} .day.event{background:#2b2118;border-color:#9a3412} }
+  @media (max-width:520px) { .day{min-height:52px;padding:4px} .day .ev{font-size:10px} }
   footer { margin-top:36px; font-size:14px; }
 </style>
 </head>
@@ -28,6 +41,49 @@
 <main>
   <h1>Korn's Thailand trip</h1>
   <p class="sub muted">For friends &amp; family — here's where I'll be. This page updates as I add plans, so check back anytime. All times Bangkok time unless noted.</p>
+
+  <section class="month">
+    <h2>December 2026</h2>
+    <div class="grid">
+      <div class="dow muted">Sun</div><div class="dow muted">Mon</div><div class="dow muted">Tue</div><div class="dow muted">Wed</div><div class="dow muted">Thu</div><div class="dow muted">Fri</div><div class="dow muted">Sat</div>
+      <div class="day empty"></div>
+      <div class="day empty"></div>
+      <div class="day"><span class="num">1</span></div>
+      <div class="day"><span class="num">2</span></div>
+      <div class="day"><span class="num">3</span></div>
+      <div class="day"><span class="num">4</span></div>
+      <div class="day"><span class="num">5</span></div>
+      <div class="day"><span class="num">6</span></div>
+      <div class="day"><span class="num">7</span></div>
+      <div class="day"><span class="num">8</span></div>
+      <div class="day"><span class="num">9</span></div>
+      <div class="day"><span class="num">10</span></div>
+      <div class="day event today"><span class="num">11</span><span class="ev">Lunch 1pm</span></div>
+      <div class="day event"><span class="num">12</span><span class="ev">Flight 7am*</span></div>
+      <div class="day"><span class="num">13</span></div>
+      <div class="day"><span class="num">14</span></div>
+      <div class="day event"><span class="num">15</span><span class="ev">Dinner 7pm</span></div>
+      <div class="day"><span class="num">16</span></div>
+      <div class="day"><span class="num">17</span></div>
+      <div class="day"><span class="num">18</span></div>
+      <div class="day"><span class="num">19</span></div>
+      <div class="day"><span class="num">20</span></div>
+      <div class="day event"><span class="num">21</span><span class="ev">Family meeting</span></div>
+      <div class="day"><span class="num">22</span></div>
+      <div class="day event"><span class="num">23</span><span class="ev">Fly to SF</span></div>
+      <div class="day"><span class="num">24</span></div>
+      <div class="day"><span class="num">25</span></div>
+      <div class="day"><span class="num">26</span></div>
+      <div class="day"><span class="num">27</span></div>
+      <div class="day"><span class="num">28</span></div>
+      <div class="day"><span class="num">29</span></div>
+      <div class="day"><span class="num">30</span></div>
+      <div class="day"><span class="num">31</span></div>
+      <div class="day empty"></div>
+      <div class="day empty"></div>
+    </div>
+    <p class="muted" style="font-size:13px">* Dec 12 flight to confirm. Details below.</p>
+  </section>
 
   <section class="card">
     <div class="date">Friday, Dec 11 · 1:00 PM</div>
